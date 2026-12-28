@@ -18,6 +18,8 @@
                         @include('partials.mock-cnn')
                     @elseif ($project['slug'] === 'dhukpuk-health-tracker')
                         @include('partials.mock-dhukpuk')
+                    @elseif ($project['slug'] === 'bangla-sentiment-ai')
+                        @include('partials.mock-sentiment')
                     @elseif ($project['slug'] === 'bangla-challenge-lab')
                         @include('partials.mock-lab')
                     @endif
