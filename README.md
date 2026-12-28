@@ -11,6 +11,10 @@ A Laravel-powered personal portfolio presenting my professional background, tech
 - **Live website:** [imran-hasan-badhon-portfolio.onrender.com](https://imran-hasan-badhon-portfolio.onrender.com)
 - **LinkedIn:** [Imran Hasan Badhon](https://www.linkedin.com/in/imran-hasan-b4a4921a7/)
 
+## Demo Preview
+
+![Portfolio preview image](https://raw.githubusercontent.com/imranbrand/imran-hasan-badhon-portfolio/main/public/images/og.jpg)
+
 ## Contents
 
 - [Overview](#overview)
