@@ -62,6 +62,8 @@
                     @include('partials.mock-shop')
                 @elseif ($project['slug'] === 'image-caption-generator')
                     @include('partials.mock-cnn')
+                @elseif ($project['slug'] === 'bangla-sentiment-ai')
+                    @include('partials.mock-sentiment')
                 @elseif ($project['slug'] === 'dhukpuk-health-tracker')
                     @include('partials.mock-dhukpuk')
                 @endif
