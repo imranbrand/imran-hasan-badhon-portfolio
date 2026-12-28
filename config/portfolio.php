@@ -110,6 +110,35 @@ return [
 
     'projects' => [
 
+        // PROJECT 00: BANGLASENTIMENT AI
+        [
+            'slug'     => 'bangla-sentiment-ai',
+            'kind'     => 'Natural Language Processing · Web App',
+            'title'    => 'BanglaSentiment AI',
+            'tagline'  => 'A browser-based Bengali and English sentiment analysis tool.',
+            'summary'  => 'A web application that classifies Bengali and English text into Positive, Negative and Neutral sentiment categories. It displays confidence and class probabilities, supports bulk analysis of up to 30 comments, summarizes sentiment distribution and exports results to CSV. Model inference runs in the browser using Transformers.js and a multilingual Hugging Face model.',
+            'status'   => 'Live demo available. Bengali predictions are experimental and should be reviewed; confidence scores are not guarantees of correctness.',
+            'role'     => 'Creator and developer: NLP integration, frontend implementation, bulk analysis workflow and deployment.',
+            'stack'    => ['JavaScript', 'HTML5', 'CSS3', 'Transformers.js', 'Hugging Face', 'NLP'],
+            'features' => [
+                ['Language support', 'Analyze Bengali and English text.'],
+                ['Sentiment prediction', 'Classifies text as Positive, Negative or Neutral with confidence and class probabilities.'],
+                ['Bulk analysis', 'Analyze up to 30 newline-separated comments in one run.'],
+                ['Summary', 'View sentiment counts, percentages and distribution.'],
+                ['CSV export', 'Download per-comment predictions and analysis results as a CSV file.'],
+                ['Browser inference', 'Runs model inference in the browser using Transformers.js and a multilingual Hugging Face model.'],
+            ],
+            'flow' => [
+                ['Input', 'Enter one text or paste multiple comments'],
+                ['Model', 'Load multilingual sentiment model'],
+                ['Predict', 'Classify each comment'],
+                ['Review', 'Inspect labels and confidence'],
+                ['Export', 'Download results as CSV'],
+            ],
+            'link'   => 'https://banglasentiment-ai.hatchable.site',
+            'github' => 'https://github.com/imranbrand/bangla-sentiment-ai',
+        ],
+
         // PROJECT 01: IBL CART 24
         [
             'slug'     => 'ibl-cart-24',
