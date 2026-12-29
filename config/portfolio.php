@@ -320,7 +320,7 @@ return [
             'title'    => 'নিজের ভূত | Nijer Bhoot',
             'tagline'  => 'A Bengali-first puzzle game where your previous paths return as ghosts.',
             'summary'  => 'A turn-based grid puzzle game. Collect stars while avoiding ghosts that replay your earlier routes. Each star creates another ghost, and every three stars advance the level and add a wall. The game supports keyboard, swipe and on-screen controls, with sound effects and locally stored best scores.',
-            'status'   => 'Playable browser game. GitHub Pages deployment can be enabled from the repository settings.',
+            'status'   => 'Live on GitHub Pages. Playable on desktop and mobile browsers.',
             'role'     => 'Creator and developer: game concept, mechanics, responsive interface and JavaScript implementation.',
             'stack'    => ['HTML5', 'CSS3', 'JavaScript', 'Local Storage', 'Web Audio API'],
             'features' => [
@@ -337,7 +337,7 @@ return [
                 ['Avoid', 'Escape ghosts replaying earlier paths'],
                 ['Advance', 'Reach the next level'],
             ],
-            'link'   => null,
+            'link'   => 'https://imranbrand.github.io/nijer-bhoot/',
             'github' => 'https://github.com/imranbrand/nijer-bhoot',
         ],
 
