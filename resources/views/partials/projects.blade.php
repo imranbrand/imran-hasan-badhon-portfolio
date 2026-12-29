@@ -3,7 +3,7 @@
     <div class="wrap">
         <div class="head rv">
             <p class="label">Selected work</p>
-            <h2>Five projects, five kinds of problems.</h2>
+            <h2>Six projects, six kinds of problems.</h2>
             <p class="sub">
                 NLP and sentiment analysis, e-commerce engineering, deep learning research, family wellness and Bengali-first interactive web experiences.
             </p>
