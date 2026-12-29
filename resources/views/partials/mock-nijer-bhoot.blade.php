@@ -1,3 +1,9 @@
+<div class="nijer-bhoot-poster-wrap" style="width:100%;overflow:hidden;border-radius:22px;border:1px solid rgba(112,132,255,.35);box-shadow:0 22px 60px rgba(15,10,50,.35);">
+    <img src="{{ asset('images/nijer-bhoot-poster.svg') }}"
+         alt="নিজের ভূত — Nijer Bhoot Bengali puzzle game poster"
+         loading="lazy"
+         style="display:block;width:100%;height:auto;">
+</div>
 <div class="mock3d tilt-mock" role="img" aria-label="নিজের ভূত Bengali puzzle game preview">
     <div class="iso" aria-hidden="true">
         <div class="slab s4"><span>👻 Ghost Replay</span></div>
