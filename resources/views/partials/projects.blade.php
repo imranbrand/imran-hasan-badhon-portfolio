@@ -22,6 +22,8 @@
                         @include('partials.mock-sentiment')
                     @elseif ($project['slug'] === 'bangla-challenge-lab')
                         @include('partials.mock-lab')
+                    @elseif ($project['slug'] === 'nijer-bhoot')
+                        @include('partials.mock-nijer-bhoot')
                     @endif
                 </div>
 
